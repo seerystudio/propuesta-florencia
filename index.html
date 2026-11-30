@@ -1115,6 +1115,9 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
 .carr img{flex:none;width:clamp(220px,26vw,300px);height:auto;aspect-ratio:4/5;scroll-snap-align:start;display:block}
 /* Destacadas reales en el perfil simulado (§09) */
 .ig__dest i img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+/* Ajustes 2026-11-30: lista de preguntas arriba, junto al título; mes y nombre de etapa en dos líneas (§12) */
+.intro:has(> .nadie){align-items:start}
+.tabla th .num{display:block;margin-bottom:4px;font-size:11px;font-weight:700;letter-spacing:.15em;color:var(--naranja)}
 </style>
 </head>
 <body>
@@ -1257,8 +1260,8 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
   </div>
   <div class="env">
     <div class="intro">
-      <p class="intro__lead">Tres cosas que tenés <em>y ninguna pediatra de la zona muestra.</em></p>
-      <p class="intro__txt">La experiencia, el material para contarla y un primer contenido que ya va en la dirección correcta.</p>
+      <p class="intro__lead">Dos cosas que tenés <em>y ninguna pediatra de la zona muestra.</em></p>
+      <p class="intro__txt">La experiencia y un primer contenido que ya va en la dirección correcta.</p>
     </div>
 
     <ol class="fichas">
@@ -1279,14 +1282,6 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
       <li class="ficha" id="act-2">
         <div>
           <p class="ficha__id"><span class="rot rot--nar">2</span></p>
-          <h3>Material de autoridad</h3>
-          <p>Ya hay de dónde sacar contenido que respalde lo que decís.</p>
-        </div>
-      </li>
-
-      <li class="ficha" id="act-3">
-        <div>
-          <p class="ficha__id"><span class="rot rot--nar">3</span></p>
           <h3>Un contenido que ya va bien encaminado</h3>
         </div>
         <div class="prueba">
@@ -1430,7 +1425,6 @@ html.js .kpis.visto .kpi:first-child h4{background-size:100% 3px}
     <div class="env">
       <span class="rot rot--nar">Parte 2 · El plan · 05</span>
       <h2>A quién le hablamos</h2>
-      <p class="sec-cab__q">A quién se le habla, con qué contenido, cómo llega el turno y cómo se mide.</p>
     </div>
   </div>
   <div class="env">
